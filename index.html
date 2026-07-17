@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irza Ichsanul Annasya — Data Analytics Manager</title>
+<meta name="description" content="Irza Ichsanul Annasya is a data analytics manager in Jakarta. Statistician by training, ten years of turning messy operational data into decisions.">
+<meta property="og:title" content="Irza Ichsanul Annasya — Data Analytics Manager">
+<meta property="og:description" content="Irza Ichsanul Annasya is a data analytics manager in Jakarta. Statistician by training, ten years of turning messy operational data into decisions.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#EBEDE8;
+    --paper-2:#E3E6DF;
+    --ink:#14181A;
+    --ink-soft:#4C5654;
+    --rule:#C7CEC3;
+    --signal:#2136E0;
+    --moss:#5E7340;
+    --display:"Bricolage Grotesque",system-ui,sans-serif;
+    --body:"IBM Plex Sans",system-ui,sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,monospace;
+    --pad:clamp(20px,5vw,64px);
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background-color:var(--paper);
+    background-image:
+      linear-gradient(to right,rgba(20,24,26,.045) 1px,transparent 1px),
+      linear-gradient(to bottom,rgba(20,24,26,.045) 1px,transparent 1px);
+    background-size:28px 28px;
+    color:var(--ink);
+    font-family:var(--body);
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+
+  .wrap{max-width:1080px;margin:0 auto;padding:0 var(--pad)}
+
+  /* ---------- nav ---------- */
+  .nav{
+    position:sticky;top:0;z-index:20;
+    background:color-mix(in srgb,var(--paper) 88%,transparent);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--rule);
+  }
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+  .nav-name{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+  .nav-links{display:flex;gap:18px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  .nav-links a{text-decoration:none;color:var(--ink-soft);padding:4px 0;border-bottom:1px solid transparent}
+  .nav-links a:hover{color:var(--ink);border-bottom-color:var(--signal)}
+  @media(max-width:640px){.nav-links a:nth-child(n+4){display:none}}
+
+  /* ---------- shared section furniture ---------- */
+  section{padding:clamp(56px,8vw,104px) 0;border-bottom:1px solid var(--rule)}
+  .eyebrow{
+    font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--ink-soft);margin:0 0 28px;display:flex;align-items:center;gap:12px;
+  }
+  .eyebrow::after{content:"";flex:1;height:1px;background:var(--rule)}
+  h2{
+    font-family:var(--display);font-weight:800;font-size:clamp(28px,4vw,44px);
+    line-height:1.05;letter-spacing:-.02em;margin:0 0 24px;
+  }
+  p{max-width:64ch}
+
+  /* ---------- hero ---------- */
+  .hero{padding-top:clamp(48px,9vw,96px);padding-bottom:clamp(48px,7vw,80px)}
+  .hero h1{
+    font-family:var(--display);font-weight:800;
+    font-size:clamp(44px,9.5vw,104px);line-height:.92;letter-spacing:-.035em;
+    margin:0 0 24px;
+  }
+  .hero h1 em{font-style:normal;color:var(--signal)}
+  .hero-lede{font-size:clamp(18px,2.2vw,23px);line-height:1.45;max-width:34ch;margin:0 0 32px}
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:8px 28px;font-family:var(--mono);font-size:12.5px;
+    color:var(--ink-soft);letter-spacing:.04em;
+  }
+  .hero-meta b{color:var(--ink);font-weight:500}
+
+  /* ---------- career plot (signature) ---------- */
+  .plot-note{font-family:var(--mono);font-size:12px;color:var(--ink-soft);margin:0 0 28px;max-width:56ch}
+  .plot{margin-top:8px}
+  .row{
+    display:grid;grid-template-columns:172px 1fr;align-items:center;
+    gap:20px;padding:7px 0;
+  }
+  .row-label{text-align:right}
+  .row-label .org{font-family:var(--display);font-weight:600;font-size:15px;line-height:1.2;display:block}
+  .row-label .role{font-family:var(--mono);font-size:10.5px;color:var(--ink-soft);letter-spacing:.04em}
+  .track{position:relative;height:30px}
+  .track::before{
+    content:"";position:absolute;left:0;right:0;top:50%;height:1px;
+    background:repeating-linear-gradient(to right,var(--rule) 0 4px,transparent 4px 8px);
+  }
+  .bar{
+    position:absolute;top:50%;transform:translateY(-50%);
+    left:var(--x);width:var(--w);height:16px;
+    background:var(--paper-2);border:1px solid var(--ink);
+    text-decoration:none;display:flex;align-items:center;
+    transition:height .18s ease,background .18s ease;
+  }
+  .bar::after{
+    content:attr(data-range);position:absolute;left:calc(100% + 8px);top:50%;
+    transform:translateY(-50%);font-family:var(--mono);font-size:10px;color:var(--ink-soft);
+    white-space:nowrap;opacity:0;transition:opacity .18s ease;pointer-events:none;
+  }
+  .bar:hover,.bar:focus-visible{height:24px;background:var(--signal)}
+  .bar:hover::after,.bar:focus-visible::after{opacity:1}
+  .bar.current{background:var(--ink)}
+  .bar.current:hover,.bar.current:focus-visible{background:var(--signal)}
+  .axis{
+    position:relative;height:34px;margin-left:192px;margin-top:4px;
+    border-top:1px solid var(--ink);
+  }
+  .tick{position:absolute;top:0;left:var(--x)}
+  .tick::before{content:"";position:absolute;top:0;left:0;width:1px;height:6px;background:var(--ink)}
+  .tick span{
+    position:absolute;top:10px;left:0;transform:translateX(-50%);
+    font-family:var(--mono);font-size:10.5px;color:var(--ink-soft);
+  }
+  @media(max-width:760px){
+    .row{grid-template-columns:1fr;gap:2px;padding:12px 0;border-bottom:1px dotted var(--rule)}
+    .row-label{text-align:left;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+    .track{height:12px}
+    .track::before{display:none}
+    .bar{position:relative;left:0 !important;width:100% !important;height:8px;top:0;transform:none}
+    .bar::after{opacity:1;position:static;transform:none;padding-left:0}
+    .bar:hover,.bar:focus-visible{height:8px}
+    .axis{display:none}
+  }
+
+  /* ---------- figures ---------- */
+  .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+  .fig{background:var(--paper);padding:24px 20px 22px}
+  .fig-n{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--ink-soft);text-transform:uppercase}
+  .fig-v{font-family:var(--display);font-weight:800;font-size:clamp(34px,5vw,48px);line-height:1;letter-spacing:-.03em;margin:10px 0 8px}
+  .fig-v small{font-size:.5em;font-weight:600;letter-spacing:0}
+  .fig-c{font-size:13.5px;line-height:1.45;color:var(--ink-soft);margin:0}
+
+  /* ---------- experience ---------- */
+  .job{padding:32px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:200px 1fr;gap:32px}
+  .job:first-of-type{border-top:1px solid var(--ink)}
+  .job-org{font-family:var(--display);font-weight:600;font-size:19px;letter-spacing:-.01em;margin:0 0 4px}
+  .job-when{font-family:var(--mono);font-size:11.5px;color:var(--ink-soft);letter-spacing:.04em}
+  .job-role{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--signal);margin:0 0 12px}
+  .job ul{margin:0;padding:0;list-style:none}
+  .job li{position:relative;padding-left:20px;margin-bottom:9px;max-width:66ch;font-size:15px}
+  .job li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border:1px solid var(--ink);background:var(--paper)}
+  .job li:last-child{margin-bottom:0}
+  @media(max-width:760px){.job{grid-template-columns:1fr;gap:14px}}
+
+  /* ---------- skills ---------- */
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px 40px}
+  .skill-h{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
+  .tags{display:flex;flex-wrap:wrap;gap:7px}
+  .tag{font-family:var(--mono);font-size:12px;padding:4px 9px;border:1px solid var(--rule);background:var(--paper-2)}
+
+  /* ---------- credentials ---------- */
+  .creds{display:grid;grid-template-columns:1.4fr 1fr;gap:56px}
+  @media(max-width:760px){.creds{grid-template-columns:1fr;gap:40px}}
+  .cert{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:11px 0;border-bottom:1px dotted var(--rule);font-size:14.5px}
+  .cert time{font-family:var(--mono);font-size:11.5px;color:var(--ink-soft);white-space:nowrap}
+  .edu{border-left:2px solid var(--moss);padding-left:20px}
+  .edu h3{font-family:var(--display);font-weight:600;font-size:18px;margin:0 0 4px}
+  .edu .deg{font-size:14.5px;color:var(--ink-soft);margin:0 0 14px}
+  .edu ul{margin:0;padding-left:18px;font-size:14.5px}
+  .edu li{margin-bottom:6px}
+
+  /* ---------- contact ---------- */
+  .contact{border-bottom:none}
+  .contact h2{font-size:clamp(32px,6vw,64px)}
+  .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .btn{
+    font-family:var(--mono);font-size:13px;letter-spacing:.06em;
+    text-decoration:none;padding:13px 20px;border:1px solid var(--ink);
+    background:var(--paper);transition:background .15s ease,color .15s ease;
+  }
+  .btn:hover{background:var(--ink);color:var(--paper)}
+  .btn.primary{background:var(--signal);border-color:var(--signal);color:#fff}
+  .btn.primary:hover{background:var(--ink);border-color:var(--ink)}
+  footer{padding:28px 0 40px;font-family:var(--mono);font-size:11px;color:var(--ink-soft);letter-spacing:.05em}
+
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important;animation:none !important}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <span class="nav-name">Irza Ichsanul Annasya</span>
+    <div class="nav-links">
+      <a href="#career">Career</a>
+      <a href="#results">Results</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero wrap">
+  <h1>Irza<br>Ichsanul<br><em>Annasya</em></h1>
+  <p class="hero-lede">Statistician by training. Ten years spent turning messy operational data into decisions people actually make.</p>
+  <div class="hero-meta">    <span><b>Data Analytics Manager</b> · Kapal Api Global</span>    <span>Jakarta, Indonesia</span>    <span>Team of 6</span>  </div>
+</header>
+
+<section id="career" class="wrap">
+  <p class="eyebrow">Fig. 1 — Career, plotted</p>
+  <h2>10 years on one axis</h2>
+  <p class="plot-note">Government statistics → e-commerce → FMCG. Hover a bar for dates, or select one to jump to the detail.</p>
+
+  <div class="plot">    <div class="row">
+      <div class="row-label"><span class="org">Kapal Api Global</span><span class="role">Data Analytics Manager</span></div>
+      <div class="track"><a class="bar current" href="#job-kapal-api-global" data-range="Apr 2023 – Present" style="--x:68.59%;--w:30.47%" aria-label="Kapal Api Global, Apr 2023 – Present"></a></div>
+    </div>    <div class="row">
+      <div class="row-label"><span class="org">Tokopedia</span><span class="role">Data Analyst</span></div>
+      <div class="track"><a class="bar" href="#job-tokopedia" data-range="Apr 2021 – Apr 2023" style="--x:49.84%;--w:18.75%" aria-label="Tokopedia, Apr 2021 – Apr 2023"></a></div>
+    </div>    <div class="row">
+      <div class="row-label"><span class="org">Paper.id</span><span class="role">Data Analyst</span></div>
+      <div class="track"><a class="bar" href="#job-paper-id" data-range="Oct 2019 – Mar 2021" style="--x:35.78%;--w:13.28%" aria-label="Paper.id, Oct 2019 – Mar 2021"></a></div>
+    </div>    <div class="row">
+      <div class="row-label"><span class="org">Spire Research</span><span class="role">Data Analyst</span></div>
+      <div class="track"><a class="bar" href="#job-spire-research-and-consulting" data-range="Mar 2019 – Oct 2019" style="--x:30.31%;--w:5.47%" aria-label="Spire Research and Consulting, Mar 2019 – Oct 2019"></a></div>
+    </div>    <div class="row">
+      <div class="row-label"><span class="org">Ralali</span><span class="role">Data Analyst</span></div>
+      <div class="track"><a class="bar" href="#job-ralali" data-range="Jul 2018 – Mar 2019" style="--x:24.06%;--w:6.25%" aria-label="Ralali, Jul 2018 – Mar 2019"></a></div>
+    </div>    <div class="row">
+      <div class="row-label"><span class="org">Badan Pusat Statistik</span><span class="role">Regional Statistics Specialist</span></div>
+      <div class="track"><a class="bar" href="#job-badan-pusat-statistik" data-range="Feb 2016 – Jul 2018" style="--x:1.41%;--w:22.66%" aria-label="Badan Pusat Statistik, Feb 2016 – Jul 2018"></a></div>
+    </div>
+    <div class="axis" aria-hidden="true">      <span class="tick" style="--x:0.63%"><span>2016</span></span>      <span class="tick" style="--x:19.38%"><span>2018</span></span>      <span class="tick" style="--x:38.13%"><span>2020</span></span>      <span class="tick" style="--x:56.88%"><span>2022</span></span>      <span class="tick" style="--x:75.63%"><span>2024</span></span>      <span class="tick" style="--x:94.38%"><span>2026</span></span>    </div>
+  </div>
+</section>
+
+<section id="results" class="wrap">
+  <p class="eyebrow">Fig. 2 — Measured outcomes</p>
+  <h2>Numbers that moved</h2>
+  <div class="figs">    <div class="fig">
+      <span class="fig-n">Pipeline reliability</span>
+      <p class="fig-v">−90<small>%</small></p>
+      <p class="fig-c">Pipeline failures cut after rebuilding data delivery infrastructure at Kapal Api Global.</p>
+    </div>    <div class="fig">
+      <span class="fig-n">Fraud detection</span>
+      <p class="fig-v">86<small>%</small></p>
+      <p class="fig-c">Accuracy of the invoice fraud model, rebuilt on logistic regression.</p>
+    </div>    <div class="fig">
+      <span class="fig-n">Fulfillment sales</span>
+      <p class="fig-v">83<small>%</small></p>
+      <p class="fig-c">Distribution fulfillment lifted from 80%, translating straight into revenue.</p>
+    </div>    <div class="fig">
+      <span class="fig-n">Electricity GMV</span>
+      <p class="fig-v">+2.37<small>%</small></p>
+      <p class="fig-c">Gained at Tokopedia through price elasticity analysis of the category.</p>
+    </div>    <div class="fig">
+      <span class="fig-n">Buyer segmentation</span>
+      <p class="fig-v">+18<small>%</small></p>
+      <p class="fig-c">GMV the month after RFM segmentation split Ralali buyers into 15 targetable groups.</p>
+    </div>    <div class="fig">
+      <span class="fig-n">Team built</span>
+      <p class="fig-v">6</p>
+      <p class="fig-c">Analysts hired, mentored and grown into a function that did not exist before.</p>
+    </div>  </div>
+</section>
+
+<section id="experience" class="wrap">
+  <p class="eyebrow">Record — Working experience</p>
+  <h2>Where the work happened</h2>  <article class="job" id="job-kapal-api-global">
+    <div>
+      <h3 class="job-org">Kapal Api Global</h3>
+      <span class="job-when">Apr 2023 – Present</span>
+    </div>
+    <div>
+      <p class="job-role">Data Analytics Manager</p>
+      <ul>        <li>Built a data team from the ground up, setting the working culture and the bar for what analysis should answer.</li>        <li>Managed 6 analysts, running mentorship and development that raised individual and team output.</li>        <li>Maintained and extended pipeline infrastructure for accurate, timely, scalable delivery across the organisation — pipeline failures down 90%.</li>        <li>Reworked daily logistics planning into a weekly process by semi-streamlining the database flow and optimising the schema for the logistics team.</li>        <li>Improved the invoice fraud detection model with logistic regression, reaching 86% accuracy.</li>        <li>Raised fulfillment distribution sales from 80% to 83%, driving significant revenue growth.</li>      </ul>
+    </div>
+  </article>  <article class="job" id="job-tokopedia">
+    <div>
+      <h3 class="job-org">Tokopedia</h3>
+      <span class="job-when">Apr 2021 – Apr 2023</span>
+    </div>
+    <div>
+      <p class="job-role">Data Analyst</p>
+      <ul>        <li>Increased conversion rate for digital goods products through A/B testing.</li>        <li>Gained 2.37% GMV in the electricity category via price elasticity analysis.</li>        <li>Maintained, developed and migrated dashboards for reporting across the module.</li>        <li>Held tracking accuracy and data management standards within designated modules.</li>      </ul>
+    </div>
+  </article>  <article class="job" id="job-paper-id">
+    <div>
+      <h3 class="job-org">Paper.id</h3>
+      <span class="job-when">Oct 2019 – Mar 2021</span>
+    </div>
+    <div>
+      <p class="job-role">Data Analyst</p>
+      <ul>        <li>Built a cohort dashboard to track churn, reducing churned users by 1%.</li>        <li>Automated external client reporting with Docker, cutting reporting time for the sales team.</li>        <li>Maintained, developed and migrated dashboards for visualisation and reporting.</li>      </ul>
+    </div>
+  </article>  <article class="job" id="job-spire-research-and-consulting">
+    <div>
+      <h3 class="job-org">Spire Research and Consulting</h3>
+      <span class="job-when">Mar 2019 – Oct 2019</span>
+    </div>
+    <div>
+      <p class="job-role">Data Analyst</p>
+      <ul>        <li>Worked every stage of project delivery: research design, data collection, analysis.</li>        <li>Wrote reports, developed strategic recommendations and presented results to clients.</li>      </ul>
+    </div>
+  </article>  <article class="job" id="job-ralali">
+    <div>
+      <h3 class="job-org">Ralali</h3>
+      <span class="job-when">Jul 2018 – Mar 2019</span>
+    </div>
+    <div>
+      <p class="job-role">Data Analyst</p>
+      <ul>        <li>Developed RFM segmentation splitting buyers into 15 segments for promotion targeting — 18% GMV increase the following month.</li>        <li>Maintained, developed and migrated dashboards for visualisation and reporting.</li>      </ul>
+    </div>
+  </article>  <article class="job" id="job-badan-pusat-statistik">
+    <div>
+      <h3 class="job-org">Badan Pusat Statistik</h3>
+      <span class="job-when">Feb 2016 – Jul 2018</span>
+    </div>
+    <div>
+      <p class="job-role">Regional Statistics Specialist</p>
+      <ul>        <li>Supervised technical delivery of regional projects, from training design through monitoring.</li>        <li>Evaluated censuses and surveys as consultant, bringing statistical analysis expertise.</li>        <li>Advised policy makers across government agencies, NGOs and other institutions.</li>      </ul>
+    </div>
+  </article></section>
+
+<section id="skills" class="wrap">
+  <p class="eyebrow">Toolkit</p>
+  <h2>What I work with</h2>
+  <div class="skills">    <div>
+      <p class="skill-h">Data processing</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">R</span><span class="tag">SQL</span><span class="tag">SPSS</span></div>
+    </div>    <div>
+      <p class="skill-h">Visualisation</p>
+      <div class="tags"><span class="tag">Tableau</span><span class="tag">Power BI</span><span class="tag">Looker</span><span class="tag">Excel</span></div>
+    </div>    <div>
+      <p class="skill-h">Databases</p>
+      <div class="tags"><span class="tag">SQL</span><span class="tag">MongoDB</span><span class="tag">BigQuery</span></div>
+    </div>    <div>
+      <p class="skill-h">Engineering &amp; tracking</p>
+      <div class="tags"><span class="tag">Git</span><span class="tag">Airflow</span><span class="tag">Docker</span><span class="tag">Google Analytics</span><span class="tag">Google Tag Manager</span></div>
+    </div>    <div>
+      <p class="skill-h">Leading the work</p>
+      <div class="tags"><span class="tag">Leadership</span><span class="tag">Project management</span><span class="tag">Critical thinking</span><span class="tag">Business acumen</span></div>
+    </div>    <div>
+      <p class="skill-h">Languages</p>
+      <div class="tags"><span class="tag">Bahasa Indonesia — native</span><span class="tag">English — IELTS 6.5</span></div>
+    </div>  </div>
+</section>
+
+<section id="credentials" class="wrap">
+  <p class="eyebrow">Appendix</p>
+  <h2>Education &amp; certificates</h2>
+  <div class="creds">
+    <div>
+      <p class="skill-h">Certificates</p>      <div class="cert"><span>Rational Problem Solving and Decision Making</span><time>Jan 2024</time></div>      <div class="cert"><span>Data Science Math Skills</span><time>Apr 2022</time></div>      <div class="cert"><span>Microsoft Professional Program in Artificial Intelligence</span><time>Dec 2019</time></div>      <div class="cert"><span>Microsoft Professional Program in Data Science</span><time>Aug 2019</time></div>      <div class="cert"><span>Business Intelligence Training (Data Science)</span><time>Oct 2018</time></div>      <div class="cert"><span>In-depth Study: System of Environmental Economic Accounting</span><time>Jan 2017</time></div>    </div>
+    <div>
+      <p class="skill-h">Education</p>
+      <div class="edu">
+        <h3>Sekolah Tinggi Ilmu Statistik</h3>
+        <p class="deg">B.Sc. Economic Statistics · 2015</p>
+        <ul>          <li>Led the statistics tennis club community across the grade.</li>          <li>Coordinated a government-backed agriculture survey in Lampung.</li>        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact wrap">
+  <p class="eyebrow">Contact</p>
+  <h2>Have data that isn't<br>answering you yet?</h2>
+  <p>I&#39;m in Jakarta, usually somewhere between a schema diagram and a stakeholder deck. Email is the fastest way to reach me.</p>
+  <div class="links">
+    <a class="btn primary" href="mailto:irza.ichsanul@gmail.com">irza.ichsanul@gmail.com</a>
+    <a class="btn" href="tel:+6281316292392">+62 813 1629 2392</a>    <a class="btn" href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a>    <a class="btn" href="Irza_Ichsanul_Annasya_CV.pdf">Download CV</a>  </div>
+  <footer>© 2026 Irza Ichsanul Annasya · Jakarta, ID</footer>
+</section>
+
+</body>
+</html>
